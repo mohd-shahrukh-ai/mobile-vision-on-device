@@ -117,6 +117,10 @@ mobile-vision-on-device/
 
 The `.tflite` files are not stored in git. They will be available in GitHub Releases.
 
+## Tools
+
+I used Claude Code as a coding assistant to help write the notebooks, the benchmark script and this README. I planned the experiments, ran the training and the phone tests, and checked every result against the raw files.
+
 ## License
 
 MIT. See `LICENSE`.
