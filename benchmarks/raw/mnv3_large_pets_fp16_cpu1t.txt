@@ -1,0 +1,18 @@
+INFO: STARTING!
+INFO: Log parameter values verbosely: [0]
+INFO: Min num runs: [50]
+INFO: Min runs duration (seconds): [0]
+INFO: Num threads: [1]
+INFO: Min warmup runs: [5]
+INFO: Report the peak memory footprint: [1]
+INFO: Graph: [/data/local/tmp/mnv3_large_pets_fp16.tflite]
+INFO: Signature to run: []
+INFO: #threads used for CPU inference: [1]
+INFO: Loaded model /data/local/tmp/mnv3_large_pets_fp16.tflite
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 190 out of 190 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 0.
+ERROR: failed to delegate DEPTHWISE_CONV_2D node #6
+ERROR: Node number 190 (TfLiteXNNPackDelegate) failed to prepare.
+ERROR: Failed to allocate tensors!
+ERROR: Benchmarking failed.
