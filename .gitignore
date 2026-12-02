@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# benchmark binary (downloaded, not committed)
+tools/
+
+# model files go to GitHub Releases, not git
+models/*.tflite
